@@ -1,4 +1,5 @@
 public class BinarySearchTutorial {
+    
     static int binarySearch(int arr[], int target){
         int low = 0;
         int high = arr.length - 1;
@@ -15,10 +16,12 @@ public class BinarySearchTutorial {
         }
         return -1;
     }
+    
     public static void main(String[] args) {
         int arr[] = {0, 1, 2, 3, 4, 5};
         int n = arr.length;
         int target = 3;
         System.out.println(binarySearch(arr, target));
     }
+    
 }
