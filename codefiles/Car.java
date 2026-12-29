@@ -1,5 +1,4 @@
 public class Car {
-
     public int mpg;
     public int age;
     public long miles;
@@ -20,21 +19,14 @@ public class Car {
         this.make = make;
         this.model = model;
     }
-
     public Car (Car c){
         this(c.mpg, c.age, c.miles, c.make, c.model);
     }
-
     public void increment(){
         miles++;
     }
-
     public void makeNoise(){
         System.out.println("beep beep");
     }
-
-    public static void main(String[] args) {
-
-    }
-
+    public static void main(String[] args) {}
 }
