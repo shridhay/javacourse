@@ -3,13 +3,11 @@ public class LL {
     LL() {
         head = null;
     }
-
     public void prepend(int data) {
         Node new_node = new Node(data);
         new_node.next = head;
         head = new_node;
     }
-
     public int pop(){
         if (head == null) {return -1;}
         int temp;
@@ -21,7 +19,6 @@ public class LL {
         current.next = null;
         return temp;
     }
-    
     public void append(int data) {
         Node new_node = new Node(data);
         if (head == null) {
@@ -35,7 +32,6 @@ public class LL {
         current.next = new_node;
         return;
     }
-
     public void traverse(Node head) {
         if (head == null) {
             return;
@@ -46,7 +42,6 @@ public class LL {
             current = current.next;
         }
     }
-
     public int length() {
         if (head == null) return 0;
         int size = 0;
@@ -57,7 +52,6 @@ public class LL {
         }
         return size;
     }
-
     public boolean contains(int key){
         if (head == null) return false;
         Node current = head;
@@ -67,15 +61,11 @@ public class LL {
         }
         return false;
     }
-
     public static void main(String[] args) {
-
         LL list = new LL();
         list.append(10);
         list.append(20);
         list.append(30);
         list.traverse(list.head);
-
     }
-
 }
