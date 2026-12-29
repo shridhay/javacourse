@@ -11,7 +11,6 @@ public class Truck extends Car{
     public void increment() {
         super.increment();
     }
-
     @Override
     public void makeNoise() {
         System.out.println("Zoom Zoom");
