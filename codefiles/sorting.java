@@ -1,7 +1,5 @@
 import java.util.Arrays;
-
 public class sorting {
-
     public static void main(String[] args) {
         int[] arr = {-1, 5, 10 , 37 , 89, 37, 1337, -56, 78};
         int n = arr.length;
@@ -21,29 +19,25 @@ public class sorting {
             }
         }
     }
-
     // Merge two subarrays L and M into arr
     static void merge(int arr[], int p, int q, int r) {
-
         // Create L ← A[p..q] and R ← A[q+1..r]
         int n1 = q - p + 1;
         int n2 = r - q;
-
         // Create 2 new arrays with new memory
         int L[] = new int[n1];
         int R[] = new int[n2];
-
-        for (int i = 0; i < n1; i++)
+        for (int i = 0; i < n1; i++){
             L[i] = arr[p + i];
-        for (int j = 0; j < n2; j++)
+        }
+        for (int j = 0; j < n2; j++){
             R[j] = arr[q + 1 + j];
-
+        }
         // Maintain current index of sub-arrays and main array
         int i, j, k;
         i = 0;
         j = 0;
         k = p;
-
         // Until we reach either end of either L or M, pick larger among
         // elements L and M and place them in the correct position at A[p..r]
         while (i < n1 && j < n2) {
@@ -56,7 +50,6 @@ public class sorting {
             }
             k++;
         }
-
         // When we run out of elements in either L or M,
         // pick up the remaining elements and put in A[p..r]
         while (i < n1) {
@@ -71,7 +64,6 @@ public class sorting {
             k++;
         }
     }
-
     // Divide the array into two subarrays, sort them and merge them
     static void mergeSort(int arr[], int l, int r) {
         if (l < r) {
@@ -81,7 +73,6 @@ public class sorting {
             merge(arr, l, mid, r);
         }
     }
-
     static void selectionSort(int[] arr){
         int size = arr.length;
         for (int step = 0; step < size; step++){
@@ -108,5 +99,4 @@ public class sorting {
             arr[j + 1] = key;
         }
     }
-
 }
