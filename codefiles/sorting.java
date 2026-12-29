@@ -6,7 +6,6 @@ public class sorting {
         mergeSort(arr, 0, n-1);
         System.out.println(Arrays.toString(arr));
     }
-
     static void bubbleSort(int arr[]){
         int size = arr.length;
         for (int step = 0; step < size - 1; step++){
