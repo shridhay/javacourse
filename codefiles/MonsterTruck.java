@@ -1,7 +1,1 @@
-public class MonsterTruck extends Truck {
-
-
-
-
-
-}
+public class MonsterTruck extends Truck {}
