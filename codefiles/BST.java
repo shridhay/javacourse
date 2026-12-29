@@ -109,9 +109,7 @@ public class BST {
         t.insert(t.root, 10);
 //        System.out.println(t.height(t.root));
 //        boolean found = t.contains(t.root, 5);
-//
 //        System.out.print(found);
-//
 //        System.out.print(t.sum(t.root));
     }
 }
