@@ -1,10 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
-
 public class hashmaptutorial {
-
     public static void main(String[] args) {
-
         HashMap<String, String> abbr = new HashMap<String, String>(5);
 //        System.out.println(abbr);
         abbr.put("UT", "UTAH");
