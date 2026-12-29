@@ -1,18 +1,13 @@
 public class Errors {
-
     public static void main(String[] args) {
-
 //        NullPointerException, ArithmeticException, ArrayIndexOutOfBoundsException, StackOverflowError
-
 //        if (true) {
 //            throw new Exception("message");
 //        }
-
         boolean b = false;
         if (b){
             throw new ArithmeticException("you messed up");
         }
-
 //        int[] arr = new int[4];
 //        try {
 //            System.out.println("Inside try block");
@@ -27,7 +22,6 @@ public class Errors {
 //        } finally {
 //            System.out.println("Inside finally");
 //        }
-
 //        int[] arr = new int[4];
 //        try{
 //            System.out.println("Inside try block");
@@ -37,6 +31,5 @@ public class Errors {
 //            int i = arr[3];
 //            System.out.println("Exception Caught in catch block");
 //        }
-
     }
 }
