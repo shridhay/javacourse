@@ -1,12 +1,7 @@
 import java.util.Arrays;
 
 public class sorting {
-    public static void main(String[] args) {
-        int[] arr = {-1, 5, 10 , 37 , 89, 37, 1337, -56, 78};
-        int n = arr.length;
-        mergeSort(arr, 0, n-1);
-        System.out.println(Arrays.toString(arr));
-    }
+    
     static void bubbleSort(int arr[]){
         int size = arr.length;
         for (int step = 0; step < size - 1; step++){
@@ -19,6 +14,7 @@ public class sorting {
             }
         }
     }
+    
     // Merge two subarrays L and M into arr
     static void merge(int arr[], int p, int q, int r) {
         // Create L ← A[p..q] and R ← A[q+1..r]
@@ -57,13 +53,13 @@ public class sorting {
             i++;
             k++;
         }
-
         while (j < n2) {
             arr[k] = R[j];
             j++;
             k++;
         }
     }
+    
     // Divide the array into two subarrays, sort them and merge them
     static void mergeSort(int arr[], int l, int r) {
         if (l < r) {
@@ -73,6 +69,7 @@ public class sorting {
             merge(arr, l, mid, r);
         }
     }
+    
     static void selectionSort(int[] arr){
         int size = arr.length;
         for (int step = 0; step < size; step++){
@@ -87,6 +84,7 @@ public class sorting {
             arr[min_idx] = temp;
         }
     }
+    
     static void insertionSort(int arr[]) {
         int size = arr.length;
         for (int step = 1; step < size; step++) {
@@ -98,5 +96,12 @@ public class sorting {
             }
             arr[j + 1] = key;
         }
+    }
+    
+    public static void main(String[] args) {
+        int[] arr = {-1, 5, 10 , 37 , 89, 37, 1337, -56, 78};
+        int n = arr.length;
+        mergeSort(arr, 0, n-1);
+        System.out.println(Arrays.toString(arr));
     }
 }
