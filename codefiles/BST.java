@@ -1,13 +1,10 @@
 import java.util.LinkedList;
 import java.util.Queue;
 public class BST {
-
     //Assuming that each node value is unique
     Node root;
     BST(){root = null;}
-
     BST(int value){root = new Node(value);}
-
     Node insert(Node node, int value){
         if (contains(root, value)) return null;
         if (node == null){
@@ -80,7 +77,6 @@ public class BST {
             }
         }
     }
-
     public void traverseLevelOrder() {
         if (root == null) {
             return;
@@ -98,9 +94,7 @@ public class BST {
             }
         }
     }
-
     public static void main(String[] args) {
-
         BST t = new BST();
         t.root = t.insert(t.root, 0);
         t.insert(t.root, 1);
@@ -113,15 +107,11 @@ public class BST {
         t.insert(t.root, 8);
         t.insert(t.root, 9);
         t.insert(t.root, 10);
-
 //        System.out.println(t.height(t.root));
-
 //        boolean found = t.contains(t.root, 5);
 //
 //        System.out.print(found);
 //
 //        System.out.print(t.sum(t.root));
-
     }
-
 }
